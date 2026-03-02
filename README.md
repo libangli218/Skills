@@ -52,7 +52,17 @@ git submodule update --init --recursive
 
 ## 首次设置：把 openclaw-docs 做成子模块并上传 GitHub
 
-按下面做一次即可，之后新 skill 同理（新建独立仓库 → 主仓库里 `git submodule add`）。
+**推荐**：在 GitHub 新建空仓库 `openclaw-docs` 后，在项目根目录执行（把 `<你的仓库URL>` 换成实际地址）：
+
+```powershell
+.\setup-openclaw-docs-submodule.ps1 -RepoUrl "https://github.com/<你的用户名>/openclaw-docs.git"
+```
+
+脚本会：把当前 openclaw-docs 推送到该仓库 → 在主仓库中改为子模块并提交。最后执行 `git push` 推送主仓库即可。
+
+---
+
+手动步骤（与上面二选一）：
 
 1. **在 GitHub 上新建一个空仓库**  
    例如仓库名：`openclaw-docs`（或 `cursor-skill-openclaw-docs`），不要勾选 “Add a README”。
