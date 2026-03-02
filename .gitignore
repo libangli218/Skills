@@ -15,4 +15,5 @@ desktop.ini
 .env
 .env.local
 
+openclaw-docs/
 # .cursor/skills/ is for submodules only; do not ignore (submodule add needs the path)
